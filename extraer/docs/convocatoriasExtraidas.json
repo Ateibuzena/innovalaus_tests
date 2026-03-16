@@ -1,0 +1,794 @@
+{
+    "total_convocatorias": 39,
+    "convocatorias": {
+        "convocatoria_893269": {
+            "id": 1094830,
+            "codigoBDNS": "893269",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 150000,
+            "fechaInicioSolicitud": "2026-04-01",
+            "fechaFinSolicitud": "2026-07-31",
+            "regiones": [
+                "ES532 - Mallorca"
+            ],
+            "descripcion": "BASES DE LA CONVOCATORIA DE SUBVENCIONES DEL AÑO 2026 PARA LA CONSERVACIÓN, RESTAURACIÓN Y REHABILITACIÓN DE FACHADAS DE BIENES INMUEBLES DEL NÚCLEO URBANO DE INCA MEDIANTE DOS LÍNEAS, CASCO ANTIGUO-CATALOGADOS Y ENSANCHE.\n",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA",
+                "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Construcción de edificios"
+            ],
+            "sectorAi": "El texto se clasifica en el sector de la construcción y rehabilitación de edificaciones.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893269&vpd=GE"
+        },
+        "convocatoria_893282": {
+            "id": 1094843,
+            "codigoBDNS": "893282",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 78000,
+            "fechaInicioSolicitud": "2026-04-07",
+            "fechaFinSolicitud": "2026-09-01",
+            "regiones": [
+                "ES30 - COMUNIDAD DE MADRID"
+            ],
+            "descripcion": "RESOLUCIÓN DEL RECTOR DE LA UNIVERSIDAD REY JUAN CARLOS POR LA QUE SE HACE PÚBLICA LA CONVOCATORIA DE AYUDAS ECONÓMICAS PARA EL PERSONAL INVESTIGADOR PREDOCTORAL AÑO 2026, FINANCIADAS POR EL BANCO SANTANDER",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "EDUCACIÓN"
+            ],
+            "sectorAi": "Educación.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893282&vpd=GE"
+        },
+        "convocatoria_893390": {
+            "id": 1094951,
+            "codigoBDNS": "893390",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 10000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES3 - COMUNIDAD DE MADRID"
+            ],
+            "descripcion": "CONVOCATORIA PARA EL OTORGAMIENTO PARA PRESTACIONES ECONÓMICAS PUNTUALES DE PAGO UNICO (AYUDAS COMPLEMENTARIAS) PARA LA MEJORA DE LAS CONDICIONES DE HABITABILIDAD DE LA VIVIENDA DE PERSONAS MAYORES Y/O CON DISCAPACIDAD, EJERCICIO 2026",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+            ],
+            "sectorAi": "Vivienda y discapacidad.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893390&vpd=GE"
+        },
+        "convocatoria_893386": {
+            "id": 1094947,
+            "codigoBDNS": "893386",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 1907380,
+            "fechaInicioSolicitud": "2025-04-25",
+            "fechaFinSolicitud": "2025-05-30",
+            "regiones": [
+                "ES21 - PAIS VASCO"
+            ],
+            "descripcion": "PROY. ITINERARIOS INTEGR. ARRAIGO SOCIAL E INCLUSIÓN P. MIGR.(CONTRATACIÓN)",
+            "tiposBeneficiarios": [
+                "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Administración Pública y de la política económica y social"
+            ],
+            "sectorAi": "El texto proporcionado parece estar relacionado con el sector de inclusión social y migración.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893386&vpd=GE"
+        },
+        "convocatoria_893304": {
+            "id": 1094865,
+            "codigoBDNS": "893304",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 950000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES3 - COMUNIDAD DE MADRID"
+            ],
+            "descripcion": "AYUDAS FOMENTO INVERSIONES TRANSFORMAC.PRODUCTOS AGRARIOS. ENTIDADES ASOCIA",
+            "tiposBeneficiarios": [
+                "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Industria de la alimentación"
+            ],
+            "sectorAi": "Sector: Agricultura y Ganadería.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893304&vpd=GE"
+        },
+        "convocatoria_893314": {
+            "id": 1094875,
+            "codigoBDNS": "893314",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 700000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES709 - Tenerife"
+            ],
+            "descripcion": "Acuerdo de 11 marzo 2026, del Consejo de Gobierno Insular, por el que se aprueba la convocatoria de subvenciones con destino a las entidades de protección animal para la financiación de gastos corrientes, ejercicios 2025 y 2026",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+            ],
+            "sectorAi": "Sector: Protección animal.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893314&vpd=GE"
+        },
+        "convocatoria_893288": {
+            "id": 1094849,
+            "codigoBDNS": "893288",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 100000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES - ESPAÑA "
+            ],
+            "descripcion": "Resolución de 13 de marzo de 2026 de la Subsecretaría de Defensa, por la que se aprueba la convocatoria de subvenciones a las asociaciones profesionales de miembros de las Fuerzas Armadas para el año 2026.",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Administración Pública y de la política económica y social"
+            ],
+            "sectorAi": "Sector: Defensa",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893288&vpd=GE"
+        },
+        "convocatoria_893289": {
+            "id": 1094850,
+            "codigoBDNS": "893289",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 15000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES212 - Gipuzkoa"
+            ],
+            "descripcion": "Bases específicas reguladoras de la concesión de subvenciones para EL Programa de Competitividad",
+            "tiposBeneficiarios": [
+                "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Otras industrias manufactureras"
+            ],
+            "sectorAi": "Sector: Competitividad.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893289&vpd=GE"
+        },
+        "convocatoria_893374": {
+            "id": 1094935,
+            "codigoBDNS": "893374",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 3368,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES421 - Albacete"
+            ],
+            "descripcion": "PROCESO SELECTIVO DE PERSONAL DE PROMOCIÓN Y DESARROLLO ECONÓMICO DEL AYUNTAMIENTO DE CAUDETE PARTICIPANTE EN PROYECTO ACREDITADO ERASMUS+ FP 2024-1-ES01-KA121-\nVET-000211471 MOVILIDAD INTERNACIONAL CANADÁ",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "ACTIVIDADES ADMINISTRATIVAS Y SERVICIOS AUXILIARES"
+            ],
+            "sectorAi": "Sector: Administración Pública.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893374&vpd=GE"
+        },
+        "convocatoria_893348": {
+            "id": 1094909,
+            "codigoBDNS": "893348",
+            "tipoConvocatoria": "Concesión directa - canónica",
+            "presupuestoTotal": 2500,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES612 - Cádiz"
+            ],
+            "descripcion": "Convocatoria de ayudas para financiar la realización de cursos de formación del Personal Técnico de Gestión, Administración y  Servicios (PTGAS) de la UCA, durante la ejecución del Plan Propio 2025-2027.Anualidad 2026.",
+            "tiposBeneficiarios": [
+                "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Investigación y desarrollo"
+            ],
+            "sectorAi": "Educación.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893348&vpd=GE"
+        },
+        "convocatoria_893283": {
+            "id": 1094844,
+            "codigoBDNS": "893283",
+            "tipoConvocatoria": "Concesión directa - canónica",
+            "presupuestoTotal": 2500000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": "2026-11-23",
+            "regiones": [
+                "ES41 - CASTILLA Y LEON"
+            ],
+            "descripcion": "Resolución de 13 de marzo de 2026 de la Presidencia del ICECYL que aprueba la convocatoria de subvenciones para financiar inversiones y gastos de Ayuntamientos para la creación, ampliación o mejora de suelo industrial en  Castilla y León",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Administración Pública y de la política económica y social"
+            ],
+            "sectorAi": "Sector: Desarrollo económico y urbano.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893283&vpd=GE"
+        },
+        "convocatoria_893351": {
+            "id": 1094912,
+            "codigoBDNS": "893351",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 187500,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES709 - Tenerife"
+            ],
+            "descripcion": "Acuerdo 11 febrero 2026, del Consejo de Gobierno Insular, por el que se aprueba la convocatoria de ayudas a favor de las Agrupaciones de Defensa Sanitaria Ganadera de la Isla de Tenerife, ejercicio 2026.",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+            ],
+            "sectorAi": "Sector: Agricultura y ganadería.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893351&vpd=GE"
+        },
+        "convocatoria_893363": {
+            "id": 1094924,
+            "codigoBDNS": "893363",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 132500,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES42 - CASTILLA LA MANCHA"
+            ],
+            "descripcion": "Subvenciones dirigidas a las entidades locales de Castilla-La Mancha para la elaboración de planes de protección civil de ámbito municipal para 2026.",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "OTROS SERVICIOS"
+            ],
+            "sectorAi": "Sector: Administración Pública / Protección Civil.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893363&vpd=GE"
+        },
+        "convocatoria_893362": {
+            "id": 1094923,
+            "codigoBDNS": "893362",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 432000,
+            "fechaInicioSolicitud": "2026-03-24",
+            "fechaFinSolicitud": "2026-04-09",
+            "regiones": [
+                "ES51 - CATALUÑA"
+            ],
+            "descripcion": "Convocatoria de becas Propulsión para la creación de series de videos en catalán o en occitano, aranés en el Aran, para las redes sociales para el período 2026-2027",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Actividades de creación, artísticas y espectáculos"
+            ],
+            "sectorAi": "Sector: Audiovisual y Multimedia",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893362&vpd=GE"
+        },
+        "convocatoria_893286": {
+            "id": 1094847,
+            "codigoBDNS": "893286",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 30000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES709 - Tenerife"
+            ],
+            "descripcion": "Acuerdo de fecha 11/03/2026 del Gobierno de Canarias relativo a otorgamiento de subvenciones, con destino a sufragar los gastos para la mejora de la promoción y comercialización de productos agroalimentarios destinados al mercado interior isla de Tenerife",
+            "tiposBeneficiarios": [
+                "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA"
+            ],
+            "sectorAi": "Sector: Agricultura y Alimentación.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893286&vpd=GE"
+        },
+        "convocatoria_893339": {
+            "id": 1094900,
+            "codigoBDNS": "893339",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 3200,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES523 - Valencia / València"
+            ],
+            "descripcion": "Subvenciones en régimen de concurrencia para Comisiones falleras con motivo de la festividad Fallas 2026, dirigidas a la financiación de los espectáculos pirotécnicos y monumentos falleros 2026",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Actividades asociativas",
+                "Actividades de creación, artísticas y espectáculos"
+            ],
+            "sectorAi": "Sector: Cultura y Fiestas Tradicionales",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893339&vpd=GE"
+        },
+        "convocatoria_893312": {
+            "id": 1094873,
+            "codigoBDNS": "893312",
+            "tipoConvocatoria": "Concesión directa - canónica",
+            "presupuestoTotal": 3000,
+            "fechaInicioSolicitud": "2026-03-20",
+            "fechaFinSolicitud": "2026-12-01",
+            "regiones": [
+                "ES521 - Alicante / Alacant"
+            ],
+            "descripcion": "Bases y convocatoria concesión de ayudas destinadas al transporte público para personas usuarias de servicios ubicados fuera del término municipal. Anualidad 2026",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "OTROS SERVICIOS"
+            ],
+            "sectorAi": "Transporte y movilidad.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893312&vpd=GE"
+        },
+        "convocatoria_893270": {
+            "id": 1094831,
+            "codigoBDNS": "893270",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 20000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES709 - Tenerife"
+            ],
+            "descripcion": "CONCESIÓN DE SUBVENCIONES EN RÉGIMEN DE CONCURRENCIA COMPETITIVA DE LA LÍNEA DE ACTUACION 1 - EDUCACIÓN, PARA EL FOMENTO DE LA ESCOLARIZACIÓN TEMPRANA DE 0 A 3 AÑOS Y LA CONCILIACIÓN DE LA VIDA FAMILIAR Y LABORAL DE LOS PADRES. EJERCICIO 2026.",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "EDUCACIÓN"
+            ],
+            "sectorAi": "El texto proporcionado pertenece al sector de la educación.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893270&vpd=GE"
+        },
+        "convocatoria_893264": {
+            "id": 1094825,
+            "codigoBDNS": "893264",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 64000,
+            "fechaInicioSolicitud": "2026-03-23",
+            "fechaFinSolicitud": "2026-04-14",
+            "regiones": [
+                "ES511 - Barcelona"
+            ],
+            "descripcion": "Convocatoria para el otorgamiento de subvenciones para el fomento de actividades en los ámbitos de Personas con diversidad funcional, Igualdad (mujeres y diversidad sexual y de género y LGTBIQ+) Participación vecinal y Promoción cívica.",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Otras actividades de servicios sociales sin alojamiento"
+            ],
+            "sectorAi": "El texto se clasifica en el sector de \"Inclusión social y diversidad\".",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893264&vpd=GE"
+        },
+        "convocatoria_893372": {
+            "id": 1094933,
+            "codigoBDNS": "893372",
+            "tipoConvocatoria": "Concesión directa - canónica",
+            "presupuestoTotal": 15000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES612 - Cádiz"
+            ],
+            "descripcion": "Convocatoria de ayudas para impulsar y facilitar la internacionalización de la oferta académica UCA mediante la incentivación de doctorados en régimen de Cotutela Internacional durante la ejecución del Plan Propio 2025-2027. Anualidad 2026.",
+            "tiposBeneficiarios": [
+                "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Investigación y desarrollo"
+            ],
+            "sectorAi": "Educación.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893372&vpd=GE"
+        },
+        "convocatoria_893271": {
+            "id": 1094832,
+            "codigoBDNS": "893271",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 32300,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES52 - COMUNIDAD VALENCIANA"
+            ],
+            "descripcion": "Ayudas de voluntariado internacional para estudiantado cooperante de la UJI (2ª edición) (GVA-UNICOP/2025/001).",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Educación postsecundaria"
+            ],
+            "sectorAi": "Educación.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893271&vpd=GE"
+        },
+        "convocatoria_893263": {
+            "id": 1094824,
+            "codigoBDNS": "893263",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 5500,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES523 - Valencia / València"
+            ],
+            "descripcion": "Convocatoria de subvenciones en régimen de concurrencia competitiva para el fomento y desarrollo de estudios de música y danza del Ayuntamiento de l'Eliana ejercicio 2026.",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "EDUCACIÓN"
+            ],
+            "sectorAi": "Educación y Cultura.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893263&vpd=GE"
+        },
+        "convocatoria_893347": {
+            "id": 1094908,
+            "codigoBDNS": "893347",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 3000,
+            "fechaInicioSolicitud": "2026-03-27",
+            "fechaFinSolicitud": "2026-04-03",
+            "regiones": [
+                "ES - ESPAÑA "
+            ],
+            "descripcion": "V EDICIÓN DE LOS PREMIOS IDEAS AULA EMPRENDE DIRIGIDA AL ESTUDIANTADO DE LA UNIVERSIDAD DE ALICANTE CURSO 2025-26",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Educación postsecundaria"
+            ],
+            "sectorAi": "Educación.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893347&vpd=GE"
+        },
+        "convocatoria_893287": {
+            "id": 1094848,
+            "codigoBDNS": "893287",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 120000,
+            "fechaInicioSolicitud": "2026-03-18",
+            "fechaFinSolicitud": "2026-04-17",
+            "regiones": [
+                "ES114 - Pontevedra"
+            ],
+            "descripcion": "ACTUACIONES DE FEDERACIÓN, SOCIEDADES DE CAZA Y ASOCIACIONES DE CAZADORES",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Caza, captura de animales y servicios relacionados con las mismas"
+            ],
+            "sectorAi": "Sector: Agricultura y Medio Ambiente.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893287&vpd=GE"
+        },
+        "convocatoria_893256": {
+            "id": 1094817,
+            "codigoBDNS": "893256",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 25887,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES523 - Valencia / València"
+            ],
+            "descripcion": "SUBVENCIONES DESTINADAS A LA ORGANIZACIÓN Y REALIZACIÓN DE EVENTOS DEPORTIVOS, PARTICIPACIÓN EN COMPETICIONES DE ÁMBITO NACIONAL E INTERNACIONAL Y ACTOS DE CELEBRACIÓN DE ANIVERSARIOS 2026",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "ACTIVIDADES ARTÍSTICAS, RECREATIVAS Y DE ENTRETENIMIENTO"
+            ],
+            "sectorAi": "El texto se clasifica en el sector de Deportes y Eventos Deportivos.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893256&vpd=GE"
+        },
+        "convocatoria_893377": {
+            "id": 1094938,
+            "codigoBDNS": "893377",
+            "tipoConvocatoria": "Concesión directa - canónica",
+            "presupuestoTotal": 5000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES612 - Cádiz"
+            ],
+            "descripcion": "Convocatoria de ayudas para financiar actividades formativas de los Estudiantes de Doctorado de la UCA, durante la ejecución del Plan Propio 2025-2027. Anualidad 2026.",
+            "tiposBeneficiarios": [
+                "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "ACTIVIDADES PROFESIONALES, CIENTÍFICAS Y TÉCNICAS"
+            ],
+            "sectorAi": "Educación.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893377&vpd=GE"
+        },
+        "convocatoria_893334": {
+            "id": 1094895,
+            "codigoBDNS": "893334",
+            "tipoConvocatoria": "Concesión directa - canónica",
+            "presupuestoTotal": 20000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES612 - Cádiz"
+            ],
+            "descripcion": "Convocatoria de ayudas dirigida a Investigadores que hayan realizado su Tesis Doctoral en un Programa de Doctorado de la Universidad de Cádiz para Estímulo a la lectura de la Tesis Doctoral durante la ejecución del Plan Propio 2025-2027. Anualidad 2026.",
+            "tiposBeneficiarios": [
+                "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Investigación y desarrollo"
+            ],
+            "sectorAi": "Educación.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893334&vpd=GE"
+        },
+        "convocatoria_893299": {
+            "id": 1094860,
+            "codigoBDNS": "893299",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 7500,
+            "fechaInicioSolicitud": "2026-03-16",
+            "fechaFinSolicitud": "2026-04-03",
+            "regiones": [
+                "ES511 - Barcelona"
+            ],
+            "descripcion": "CONVOCATORIA PARA LA CONCESIÓN DE SUBVENCIONES EN RÈGIMEN DE CONCURRÉNCIA COMPETITIVA PARA EL ATORGAMIENTO DE SUBVENCIONES DEL AJUNTAMIENTO DE SENTMENAT PARA LAS AFAS DEL MUNICIPIO",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "EDUCACIÓN"
+            ],
+            "sectorAi": "Sector: Administración Pública / Ayuntamientos",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893299&vpd=GE"
+        },
+        "convocatoria_893352": {
+            "id": 1094913,
+            "codigoBDNS": "893352",
+            "tipoConvocatoria": "Concesión directa - canónica",
+            "presupuestoTotal": 5000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES612 - Cádiz"
+            ],
+            "descripcion": "Convocatoria de ayudas dirigida a financiar  la asistencia a Congresos Científicos del Personal Técnico de Administración y Servicios PTGAS, para asistencia a Congresos Científicos, durante la ejecución del Plan Propio 2025-2027. Anualidad 2026.",
+            "tiposBeneficiarios": [
+                "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Investigación y desarrollo"
+            ],
+            "sectorAi": "Educación.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893352&vpd=GE"
+        },
+        "convocatoria_893294": {
+            "id": 1094855,
+            "codigoBDNS": "893294",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 234000,
+            "fechaInicioSolicitud": "2026-03-19",
+            "fechaFinSolicitud": "2026-04-10",
+            "regiones": [
+                "ES419 - Zamora"
+            ],
+            "descripcion": "CONVOCATORIA DE SUBVENCIONES EN REGIMEN DE CONCURRENCIA COMPETITIVA A CLUBES DEPORTIVOS DE AMBITO FEDERADO DE LA PROVINCIA DE ZAMORA 2026",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Actividades deportivas"
+            ],
+            "sectorAi": "Deportes.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893294&vpd=GE"
+        },
+        "convocatoria_893359": {
+            "id": 1094920,
+            "codigoBDNS": "893359",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 60000,
+            "fechaInicioSolicitud": "2026-04-01",
+            "fechaFinSolicitud": "2026-04-30",
+            "regiones": [
+                "ES523 - Valencia / València"
+            ],
+            "descripcion": "Convocatoria de las ayudas a explotaciones agrarias en perfecto estado de cultivo, ejercicio 2026",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Agricultura, ganadería, caza y servicios relacionados con las mismas"
+            ],
+            "sectorAi": "Agricultura.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893359&vpd=GE"
+        },
+        "convocatoria_893373": {
+            "id": 1094934,
+            "codigoBDNS": "893373",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 295000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": "2026-10-31",
+            "regiones": [
+                "ES521 - Alicante / Alacant"
+            ],
+            "descripcion": "CONVOCATORIA DE PRESTACIONES ECONÓMICAS INDIVIDUALIZADAS EN MATERIA DE SERVICIOS SOCIALES, ANUALIDAD 2026",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "ACTIVIDADES SANITARIAS Y DE SERVICIOS SOCIALES"
+            ],
+            "sectorAi": "Servicios Sociales.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893373&vpd=GE"
+        },
+        "convocatoria_893358": {
+            "id": 1094919,
+            "codigoBDNS": "893358",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 21900,
+            "fechaInicioSolicitud": "2026-03-23",
+            "fechaFinSolicitud": "2026-04-14",
+            "regiones": [
+                "ES511 - Barcelona"
+            ],
+            "descripcion": "Convocatoria pública para la concesión de subvenciones año 2026 - Área de Educación, Cultura y Acción Social (ámbito Cultura)",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Actividades de bibliotecas, archivos, museos y otras actividades culturales"
+            ],
+            "sectorAi": "El texto se clasifica en el sector de Cultura.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893358&vpd=GE"
+        },
+        "convocatoria_893301": {
+            "id": 1094862,
+            "codigoBDNS": "893301",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 400000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES521 - Alicante / Alacant"
+            ],
+            "descripcion": "PLAN DE AYUDAS A CLUBES DE DEPORTES DE EQUIPO PARTICIPANTES EN LIGAS NACIONALES Y EUROPEAS. ANUALIDAD 2026 (PACE-2026)",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Actividades deportivas"
+            ],
+            "sectorAi": "Sector: Deportes.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893301&vpd=GE"
+        },
+        "convocatoria_893382": {
+            "id": 1094943,
+            "codigoBDNS": "893382",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 250000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES418 - Valladolid"
+            ],
+            "descripcion": "Acuerdo del Pleno nº 29/26, de 27 febrero, por el que se aprueba la Convocatoria de Subvenciones a Ayuntamientos y Entidades Locales Menores de la provincia de Valladolid para la instalación permanente o temporal de oficinas de turismo, año 2026",
+            "tiposBeneficiarios": [
+                "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Actividades de agencias de viajes, operadores turísticos, servicios de reservas y actividades relacionadas con los mismos"
+            ],
+            "sectorAi": "El texto se clasifica en el sector de turismo.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893382&vpd=GE"
+        },
+        "convocatoria_893279": {
+            "id": 1094840,
+            "codigoBDNS": "893279",
+            "tipoConvocatoria": "Concesión directa - canónica",
+            "presupuestoTotal": 15000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES612 - Cádiz"
+            ],
+            "descripcion": "Convocatoria de ayuda dirigida a  estudiantes de Grado, Máster y Doctorado de la Universidad de Cádiz, para financiar la asistencia a Congresos Científicos, durante la ejecución del Plan Propio 2025-2027. Anualidad 2026.",
+            "tiposBeneficiarios": [
+                "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Investigación y desarrollo"
+            ],
+            "sectorAi": "Educación.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893279&vpd=GE"
+        },
+        "convocatoria_893356": {
+            "id": 1094917,
+            "codigoBDNS": "893356",
+            "tipoConvocatoria": "Concesión directa - canónica",
+            "presupuestoTotal": 100000,
+            "fechaInicioSolicitud": null,
+            "fechaFinSolicitud": null,
+            "regiones": [
+                "ES612 - Cádiz"
+            ],
+            "descripcion": "Convocatoria de ayudas para fomentar las estancias de investigadores en formación de la UCA en centros de investigación extranjeros con el objeto de obtener la Mención de Doctorado Internacional durante la ejecución del Plan Propio 2025-2027Anualidad 2026",
+            "tiposBeneficiarios": [
+                "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Investigación y desarrollo"
+            ],
+            "sectorAi": "Sector: Investigación y Desarrollo (I+D)",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893356&vpd=GE"
+        },
+        "convocatoria_893338": {
+            "id": 1094899,
+            "codigoBDNS": "893338",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 465,
+            "fechaInicioSolicitud": "2026-03-24",
+            "fechaFinSolicitud": "2026-05-03",
+            "regiones": [
+                "ES - ESPAÑA "
+            ],
+            "descripcion": "VI CONCURSO DE ARTES VISUALES DE LA PLATAFORMA INTERACTUA - UNIVERSIDAD DE ALICANTE",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Educación postsecundaria"
+            ],
+            "sectorAi": "Artes visuales.",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893338&vpd=GE"
+        },
+        "convocatoria_893323": {
+            "id": 1094884,
+            "codigoBDNS": "893323",
+            "tipoConvocatoria": "Concurrencia competitiva - canónica",
+            "presupuestoTotal": 300000,
+            "fechaInicioSolicitud": "2026-01-01",
+            "fechaFinSolicitud": "2026-11-15",
+            "regiones": [
+                "ES213 - Bizkaia"
+            ],
+            "descripcion": "UDALAREN 2026ko GIZARTE-LARRIALDIETARAKO LAGUNTZAK/ AYUDAS DE URGENCIA SOCIAL MUNICIPAL 2026",
+            "tiposBeneficiarios": [
+                "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+            ],
+            "sectores": [
+                "Actividades de servicios sociales sin alojamiento"
+            ],
+            "sectorAi": "Sector: Servicios Sociales",
+            "url": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias?numConv=893323&vpd=GE"
+        }
+    },
+    "metadata": {
+        "archivo": "docs/ultimasConvocatorias.pdf",
+        "fuente": "BDNS",
+        "pais": "España",
+        "ano": 2026
+    }
+}
