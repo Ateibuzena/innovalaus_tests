@@ -2,9 +2,12 @@ import os
 import json
 from openai import OpenAI
 from dotenv import load_dotenv
+from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel
 
 load_dotenv()  # Carga variables de entorno desde .env
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+app = FastAPI(title="Clasificador de Convocatorias")
 
 CONVOCATORIA_TEXTO = """
 Programa de ayudas para proyectos de innovación en el sector agroalimentario.
@@ -27,6 +30,11 @@ sector retail y distribución. Está explorando el mercado agroalimentario
 como nueva vertical.
 """
 
+myinput = {
+  "texto_convocatoria": "Programa de ayudas para proyectos de innovación en el sector agroalimentario. Se financiarán iniciativas que incorporen tecnología digital para la mejora de procesos productivos, trazabilidad, reducción de residuos o sostenibilidad en la cadena de valor del sector primario y la industria alimentaria. Presupuesto máximo por proyecto: 150.000€. Las entidades beneficiarias deben ser PYMEs con actividad en el territorio nacional y al menos 2 años de antigüedad. El plazo de presentación finaliza el 30 de junio de 2025.",
+  "perfil_cliente": "Nombre: FreshTech Solutions S.L. Sector: Desarrollo de software para gestión logística. Empleados: 12. Antigüedad: 5 años. Descripción: Empresa tecnológica especializada en software de trazabilidad y gestión de cadena de suministro. Actualmente trabaja con clientes del sector retail y distribución. Está explorando el mercado agroalimentario como nueva vertical."
+}
+
 SECTORES = [
     "Agroalimentario",
     "Tecnología e Innovación Digital",
@@ -39,6 +47,17 @@ SECTORES = [
     "Comercio y Retail",
     "Otro",
 ]
+
+class ClasificacionRequest(BaseModel):
+    texto_convocatoria: str
+    perfil_cliente: str
+
+class ClasificacionResponse(BaseModel):
+    sector: str
+    aplica: bool
+    confianza: str          # "alta" | "media" | "baja"
+    justificacion: str
+    requisitos_clave: list[str]
 
 def clasificar_convocatoria(texto_convocatoria: str, perfil_cliente: str) -> dict:
     """
@@ -120,17 +139,11 @@ def mostrar_resultado(resultado: dict) -> None:
 
     print("\n" + "="*50)
 
+@app.post("/clasificar", response_model=ClasificacionResponse)
+async def clasificar(request: ClasificacionRequest):
+    resultado = clasificar_convocatoria(request.texto_convocatoria, request.perfil_cliente)
+    return ClasificacionResponse(**resultado)
 
-if __name__ == "__main__":
-    print("Clasificando convocatoria...")
-
-    resultado = clasificar_convocatoria(
-        texto_convocatoria=CONVOCATORIA_TEXTO,
-        perfil_cliente=PERFIL_CLIENTE,
-    )
-
-    mostrar_resultado(resultado)
-
-    # Bonus: guardar resultado en JSON
-    with open("resultado_clasificacion.json", "w", encoding="utf-8") as f:
-        json.dump(resultado, f, ensure_ascii=False, indent=4)
+@app.get("/health")
+def health():
+    return {"status": "ok"}

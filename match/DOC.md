@@ -1,4 +1,6 @@
+
 ## Example Usage
+uvicorn api:app --reload
 
 ```python
 python match.py
